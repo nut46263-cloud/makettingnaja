@@ -1,6 +1,0 @@
-{
-  "name": "SmartShop",
-  "description": "SmartShop - แอปพลิเคชันช้อปปิ้งออนไลน์สไตล์ Shopee โทนสีฟ้าคราม พร้อมระบบสมาชิกและตะกร้าสินค้า",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
