@@ -18,3 +18,11 @@ View your app in AI Studio: https://ai.studio/apps/09ecdfd0-2abc-4406-ba69-e583f
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+
+## GitHub Pages
+
+This app is configured to publish on GitHub Pages at:
+
+`https://nut46263-cloud.github.io/makettingnaja/`
+
+If GitHub Pages is enabled, the site should be available at the URL above after a few minutes.
